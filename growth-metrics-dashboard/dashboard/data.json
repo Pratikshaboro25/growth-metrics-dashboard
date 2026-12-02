@@ -1,0 +1,315 @@
+{
+  "simulated": true,
+  "kpis": {
+    "total_users": 5657,
+    "activation_rate": 20.8,
+    "w1_retention": 28.7,
+    "w4_retention": 8.6
+  },
+  "funnel": [
+    {
+      "step": "Installed",
+      "users": 5657,
+      "pct_of_start": 100.0,
+      "pct_of_prev": 100.0
+    },
+    {
+      "step": "Signed up",
+      "users": 3605,
+      "pct_of_start": 63.7,
+      "pct_of_prev": 63.7
+    },
+    {
+      "step": "Started a quiz",
+      "users": 2100,
+      "pct_of_start": 37.1,
+      "pct_of_prev": 58.3
+    },
+    {
+      "step": "Finished a quiz",
+      "users": 1175,
+      "pct_of_start": 20.8,
+      "pct_of_prev": 56.0
+    }
+  ],
+  "weekly": [
+    {
+      "label": "01 Jun",
+      "signups": 256,
+      "activation_rate": 19.9
+    },
+    {
+      "label": "08 Jun",
+      "signups": 293,
+      "activation_rate": 22.2
+    },
+    {
+      "label": "15 Jun",
+      "signups": 325,
+      "activation_rate": 23.4
+    },
+    {
+      "label": "22 Jun",
+      "signups": 406,
+      "activation_rate": 23.9
+    },
+    {
+      "label": "29 Jun",
+      "signups": 417,
+      "activation_rate": 20.4
+    },
+    {
+      "label": "06 Jul",
+      "signups": 416,
+      "activation_rate": 21.9
+    },
+    {
+      "label": "13 Jul",
+      "signups": 510,
+      "activation_rate": 22.0
+    },
+    {
+      "label": "20 Jul",
+      "signups": 531,
+      "activation_rate": 22.4
+    },
+    {
+      "label": "27 Jul",
+      "signups": 557,
+      "activation_rate": 21.0
+    },
+    {
+      "label": "03 Aug",
+      "signups": 660,
+      "activation_rate": 18.2
+    },
+    {
+      "label": "10 Aug",
+      "signups": 613,
+      "activation_rate": 18.9
+    },
+    {
+      "label": "17 Aug",
+      "signups": 673,
+      "activation_rate": 18.7
+    }
+  ],
+  "cohorts": [
+    {
+      "label": "01 Jun",
+      "size": 256,
+      "weeks": [
+        25.0,
+        19.5,
+        13.3,
+        7.0,
+        5.1,
+        4.7,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "label": "08 Jun",
+      "size": 293,
+      "weeks": [
+        30.7,
+        22.5,
+        15.7,
+        5.5,
+        5.1,
+        4.1,
+        2.7,
+        0.7
+      ]
+    },
+    {
+      "label": "15 Jun",
+      "size": 325,
+      "weeks": [
+        28.3,
+        21.5,
+        15.1,
+        10.5,
+        5.8,
+        6.2,
+        1.8,
+        0.9
+      ]
+    },
+    {
+      "label": "22 Jun",
+      "size": 406,
+      "weeks": [
+        25.6,
+        21.7,
+        13.3,
+        9.4,
+        6.2,
+        3.7,
+        2.0,
+        1.7
+      ]
+    },
+    {
+      "label": "29 Jun",
+      "size": 417,
+      "weeks": [
+        26.1,
+        16.5,
+        12.0,
+        9.1,
+        6.0,
+        3.4,
+        3.4,
+        1.2
+      ]
+    },
+    {
+      "label": "06 Jul",
+      "size": 416,
+      "weeks": [
+        32.5,
+        23.3,
+        13.2,
+        7.2,
+        5.3,
+        2.4,
+        2.4,
+        1.9
+      ]
+    },
+    {
+      "label": "13 Jul",
+      "size": 510,
+      "weeks": [
+        27.3,
+        19.6,
+        15.5,
+        9.6,
+        6.5,
+        3.1,
+        2.2,
+        1.2
+      ]
+    },
+    {
+      "label": "20 Jul",
+      "size": 531,
+      "weeks": [
+        33.0,
+        21.8,
+        15.4,
+        9.8,
+        5.8,
+        3.0,
+        2.8,
+        1.3
+      ]
+    },
+    {
+      "label": "27 Jul",
+      "size": 557,
+      "weeks": [
+        28.5,
+        21.4,
+        14.4,
+        8.4,
+        4.8,
+        2.9,
+        1.1,
+        1.4
+      ]
+    },
+    {
+      "label": "03 Aug",
+      "size": 660,
+      "weeks": [
+        27.4,
+        19.5,
+        11.5,
+        7.1,
+        3.2,
+        2.6,
+        2.1,
+        0.8
+      ]
+    },
+    {
+      "label": "10 Aug",
+      "size": 613,
+      "weeks": [
+        30.3,
+        19.9,
+        13.9,
+        8.3,
+        5.7,
+        2.3,
+        2.1,
+        1.6
+      ]
+    },
+    {
+      "label": "17 Aug",
+      "size": 673,
+      "weeks": [
+        28.4,
+        19.8,
+        16.0,
+        10.3,
+        7.6,
+        4.5,
+        2.5,
+        1.5
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Friend referral",
+      "users": 867,
+      "activation": 42.1,
+      "w4_retention": 19.3
+    },
+    {
+      "channel": "Google search",
+      "users": 1433,
+      "activation": 23.1,
+      "w4_retention": 8.5
+    },
+    {
+      "channel": "YouTube",
+      "users": 1363,
+      "activation": 17.5,
+      "w4_retention": 6.7
+    },
+    {
+      "channel": "Instagram ads",
+      "users": 1994,
+      "activation": 12.1,
+      "w4_retention": 5.5
+    }
+  ],
+  "abtest": {
+    "name": "Personalised first quiz",
+    "A": {
+      "users": 2851,
+      "activated": 509,
+      "rate": 17.9
+    },
+    "B": {
+      "users": 2806,
+      "activated": 666,
+      "rate": 23.7
+    },
+    "abs_lift_pts": 5.9,
+    "rel_lift_pct": 32.9,
+    "ci95_pts": [
+      3.8,
+      8.0
+    ],
+    "z": 5.45,
+    "p_value": 0.0,
+    "significant": true
+  }
+}
