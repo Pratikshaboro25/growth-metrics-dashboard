@@ -187,7 +187,7 @@ node --test "tests/js/*.test.mjs"
 python scripts/screenshots.py http://127.0.0.1:8000   # optional: refresh the screenshots
 ```
 
-Regenerating with seed 42 reproduces the committed files byte for byte, and a test checks this. The dashboard also opens directly from `dashboard/index.html`, with no server needed.
+Regenerating with seed 42 reproduces the committed CSV and JSON contents byte for byte. The test compares the decompressed event CSV because gzip encoding may differ across zlib versions. The dashboard also opens directly from `dashboard/index.html`, with no server needed.
 
 ## Deploy
 

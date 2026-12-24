@@ -1,5 +1,6 @@
 """Checks on the committed dataset and outputs that the dashboard and README rely on."""
 
+import gzip
 import hashlib
 import json
 
@@ -20,8 +21,14 @@ def _payload():
 def test_generator_is_deterministic(tmp_path):
     generate.main(out_dir=tmp_path)
     for name in ("users.csv", "events.csv.gz", "simulation_truth.json"):
-        a = hashlib.sha256((tmp_path / name).read_bytes()).hexdigest()
-        b = hashlib.sha256((C.DATA_DIR / name).read_bytes()).hexdigest()
+        generated = (tmp_path / name).read_bytes()
+        committed = (C.DATA_DIR / name).read_bytes()
+        # gzip encoding can vary with the platform zlib version; compare event CSV bytes.
+        if name.endswith(".gz"):
+            generated = gzip.decompress(generated)
+            committed = gzip.decompress(committed)
+        a = hashlib.sha256(generated).hexdigest()
+        b = hashlib.sha256(committed).hexdigest()
         assert a == b, f"{name} differs from the committed file"
 
 
