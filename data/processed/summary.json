@@ -1,0 +1,277 @@
+{
+  "users": 5559,
+  "events_clean": 60699,
+  "data_quality": {
+    "raw_rows": 60942,
+    "duplicate_rows_removed": 243,
+    "completes_without_start": 40,
+    "events_after_obs_end": 0
+  },
+  "kpis_all": {
+    "installs": 5559,
+    "signups": 3713,
+    "activation_rate": 0.304586,
+    "activation_eligible": 5102,
+    "onboarding_rate": 0.788755,
+    "d1": 0.146035,
+    "d7": 0.080753,
+    "d30": 0.020941,
+    "d1_eligible": 5485,
+    "d7_eligible": 5102,
+    "d30_eligible": 3677,
+    "avg_dau_last28": 171.1,
+    "mau_end": 1636,
+    "stickiness_last28": 0.104567,
+    "quiz_completion_rate": 0.781658,
+    "quizzes_per_wau": 2.01
+  },
+  "funnel_all": [
+    {
+      "stage": "Installed",
+      "users": 5102,
+      "pct_of_installs": 1.0,
+      "pct_of_previous": 1.0,
+      "dropped": null
+    },
+    {
+      "stage": "Signed up",
+      "users": 3415,
+      "pct_of_installs": 0.669345,
+      "pct_of_previous": 0.669345,
+      "dropped": 1687
+    },
+    {
+      "stage": "Started a quiz",
+      "users": 1839,
+      "pct_of_installs": 0.360447,
+      "pct_of_previous": 0.538507,
+      "dropped": 1576
+    },
+    {
+      "stage": "Completed a quiz (activated)",
+      "users": 1554,
+      "pct_of_installs": 0.304586,
+      "pct_of_previous": 0.845024,
+      "dropped": 285
+    },
+    {
+      "stage": "Completed a second quiz",
+      "users": 1087,
+      "pct_of_installs": 0.213054,
+      "pct_of_previous": 0.699485,
+      "dropped": 467
+    }
+  ],
+  "time_to_activation": {
+    "activated_users": 1554,
+    "median_hours": 4.04,
+    "p75_hours": 36.55,
+    "buckets": [
+      {
+        "bucket": "< 1 hour",
+        "users": 674,
+        "share": 0.433719
+      },
+      {
+        "bucket": "1-24 hours",
+        "users": 371,
+        "share": 0.238739
+      },
+      {
+        "bucket": "1-3 days",
+        "users": 322,
+        "share": 0.207207
+      },
+      {
+        "bucket": "3-7 days",
+        "users": 187,
+        "share": 0.120335
+      }
+    ]
+  },
+  "channels": [
+    {
+      "channel": "Friend referral",
+      "installs": 789,
+      "cpi_inr": 35.0,
+      "spend_inr": 27615.0,
+      "eligible_installs": 715,
+      "activated": 329,
+      "activation_rate": 0.46014,
+      "d7_retention": 0.144056,
+      "d30_retention": 0.036398,
+      "d30_retained_users": 19,
+      "d30_eligible": 522,
+      "cost_per_activated_inr": 76.06383,
+      "cost_per_d30_retained_inr": 961.578947
+    },
+    {
+      "channel": "YouTube",
+      "installs": 1445,
+      "cpi_inr": 55.0,
+      "spend_inr": 79475.0,
+      "eligible_installs": 1318,
+      "activated": 416,
+      "activation_rate": 0.31563,
+      "d7_retention": 0.078907,
+      "d30_retention": 0.021807,
+      "d30_retained_users": 21,
+      "d30_eligible": 963,
+      "cost_per_activated_inr": 174.254808,
+      "cost_per_d30_retained_inr": 2522.142857
+    },
+    {
+      "channel": "Google search",
+      "installs": 1374,
+      "cpi_inr": 72.0,
+      "spend_inr": 98928.0,
+      "eligible_installs": 1238,
+      "activated": 434,
+      "activation_rate": 0.350565,
+      "d7_retention": 0.096931,
+      "d30_retention": 0.026756,
+      "d30_retained_users": 24,
+      "d30_eligible": 897,
+      "cost_per_activated_inr": 205.382488,
+      "cost_per_d30_retained_inr": 2691.0
+    },
+    {
+      "channel": "Instagram ads",
+      "installs": 1951,
+      "cpi_inr": 48.0,
+      "spend_inr": 93648.0,
+      "eligible_installs": 1831,
+      "activated": 375,
+      "activation_rate": 0.204806,
+      "d7_retention": 0.046423,
+      "d30_retention": 0.010039,
+      "d30_retained_users": 13,
+      "d30_eligible": 1295,
+      "cost_per_activated_inr": 234.368,
+      "cost_per_d30_retained_inr": 4781.538462
+    }
+  ],
+  "experiment": {
+    "srm": {
+      "n_control": 1469,
+      "n_treatment": 1472,
+      "share_treatment": 0.5005100306018361,
+      "chi2": 0.003060183611016661,
+      "p_value": 0.9558843842166956,
+      "threshold": 0.001,
+      "srm_detected": false
+    },
+    "primary": {
+      "metric": "activation_7d",
+      "n_c": 1469,
+      "x_c": 657,
+      "n_t": 1472,
+      "x_t": 699,
+      "rate_c": 0.4472430224642614,
+      "rate_t": 0.4748641304347826,
+      "diff": 0.027621107970521197,
+      "rel_lift": 0.061758611276553486,
+      "z": 1.5024808059262031,
+      "p_value": 0.1329729813298217,
+      "ci_low": -0.008396228497019001,
+      "ci_high": 0.0636384444380614,
+      "alpha": 0.05
+    },
+    "guardrails": [
+      {
+        "metric": "d7_retention",
+        "n_c": 1469,
+        "x_c": 173,
+        "n_t": 1472,
+        "x_t": 179,
+        "rate_c": 0.11776718856364875,
+        "rate_t": 0.12160326086956522,
+        "diff": 0.0038360723059164686,
+        "rel_lift": 0.03257335385775313,
+        "z": 0.320451082330443,
+        "p_value": 0.7486264072971438,
+        "ci_low": -0.01962562439799754,
+        "ci_high": 0.027297769009830476,
+        "alpha": 0.05
+      },
+      {
+        "metric": "d14_retention",
+        "n_c": 1469,
+        "x_c": 119,
+        "n_t": 1472,
+        "x_t": 98,
+        "rate_c": 0.08100748808713411,
+        "rate_t": 0.06657608695652174,
+        "diff": -0.014431401130612365,
+        "rel_lift": -0.17814897698209717,
+        "z": -1.4968814104178885,
+        "p_value": 0.1344241180771222,
+        "ci_low": -0.03332190717944846,
+        "ci_high": 0.004459104918223732,
+        "alpha": 0.05
+      }
+    ],
+    "decision": {
+      "decision": "ITERATE",
+      "reason": "No statistically significant change in the primary metric.",
+      "guardrails_breached": []
+    },
+    "planned_n_per_group": 1471,
+    "power_check": {
+      "planned_baseline": 0.35,
+      "observed_control_rate": 0.4472430224642614,
+      "mde": 0.05,
+      "n_needed_at_observed_baseline": 1564,
+      "power_at_achieved_n": 0.7749761530491102,
+      "note": "Design power for the planned 5 pp MDE at the observed control rate. This is NOT 'observed power' computed from the observed effect, which adds no information beyond the p-value."
+    },
+    "simulation_truth": {
+      "true_effect": 0.054743284597075836,
+      "ci_contains_truth": true,
+      "note": "Known only because the data is simulated: every assigned user was simulated under both arms with the same random stream, so their 7-day activation under control and under treatment is known. The difference of the two averages is the true effect for these users. Real experiments never observe both outcomes."
+    }
+  },
+  "experiments_ranked": [
+    {
+      "name": "Auto-start a 5-question personalised quiz after onboarding",
+      "rice": 1480.0,
+      "reach_per_quarter": 2960.0
+    },
+    {
+      "name": "Day-1 'finish your next quiz' reminder",
+      "rice": 1077.0,
+      "reach_per_quarter": 1347.0
+    },
+    {
+      "name": "One-tap signup (Google / phone OTP)",
+      "rice": 737.0,
+      "reach_per_quarter": 4422.0
+    }
+  ],
+  "bottlenecks": [
+    {
+      "from": "Installed",
+      "to": "Signed up",
+      "lost_users": 1687,
+      "conversion": 0.669345
+    },
+    {
+      "from": "Signed up",
+      "to": "Started a quiz",
+      "lost_users": 1576,
+      "conversion": 0.538507
+    },
+    {
+      "from": "Completed a quiz (activated)",
+      "to": "Completed a second quiz",
+      "lost_users": 467,
+      "conversion": 0.699485
+    },
+    {
+      "from": "Started a quiz",
+      "to": "Completed a quiz (activated)",
+      "lost_users": 285,
+      "conversion": 0.845024
+    }
+  ]
+}
