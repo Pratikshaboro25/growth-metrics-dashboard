@@ -5,7 +5,7 @@
 **Product analytics and experimentation for QuizLoop, a fictional exam-prep quiz app.**
 GrowthLens takes a raw event log and turns it into product decisions. It covers activation funnels, retention with correct censoring, channel unit economics, an A/B test with SRM checks and guardrails, and an experiment planner.
 
-**Live dashboard:** https://pratikshaboro25.github.io/growth-metrics-dashboard/
+**Live dashboard:** [Open GrowthLens](https://pratikshaboro25.github.io/growth-metrics-dashboard/) (hosted on GitHub Pages)
 
 > **All data is simulated.** QuizLoop is not a real product. `growthlens/generate.py` creates a reproducible event log (seed 42) so the full workflow can be built, tested and explained end to end. Marketing costs are assumptions. The results demonstrate the method; they are not evidence about a real app.
 
@@ -187,7 +187,3 @@ node --test "tests/js/*.test.mjs"
 ```
 
 Regenerating with seed 42 reproduces the committed CSV and JSON contents byte for byte. The test compares the decompressed event CSV because gzip encoding may differ across zlib versions. The dashboard also opens directly from `dashboard/index.html`, with no server needed.
-
-## Deploy
-
-GitHub Pages serves the repository root. `index.html` redirects to `dashboard/`. In the repository's **Settings → Pages**, choose *Deploy from a branch*, branch `main`, folder `/ (root)`. Nothing is built at deploy time, and the site needs no API keys or secrets.
