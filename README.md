@@ -1,9 +1,9 @@
 # GrowthLens
 
+**Built by [Pratiksha Boro](https://github.com/Pratikshaboro25)**
+
 **Product analytics and experimentation for QuizLoop, a fictional exam-prep quiz app.**
 GrowthLens takes a raw event log and turns it into product decisions. It covers activation funnels, retention with correct censoring, channel unit economics, an A/B test with SRM checks and guardrails, and an experiment planner.
-
-Built by **[Pratiksha Boro](https://github.com/Pratikshaboro25)**
 
 **Live dashboard:** https://pratikshaboro25.github.io/growth-metrics-dashboard/
 
@@ -184,7 +184,6 @@ To run the tests:
 python -m playwright install chromium        # once, for the browser tests
 python -m pytest
 node --test "tests/js/*.test.mjs"
-python scripts/screenshots.py http://127.0.0.1:8000   # optional: refresh the screenshots
 ```
 
 Regenerating with seed 42 reproduces the committed CSV and JSON contents byte for byte. The test compares the decompressed event CSV because gzip encoding may differ across zlib versions. The dashboard also opens directly from `dashboard/index.html`, with no server needed.
