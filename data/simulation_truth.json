@@ -1,0 +1,9 @@
+{
+  "note": "Known only because the data is simulated: every assigned user was simulated under both arms with the same random stream, so their 7-day activation under control and under treatment is known. The difference of the two averages is the true effect for these users. Real experiments never observe both outcomes.",
+  "assigned_users": 2941,
+  "true_rate_control_all_assigned": 0.4342060523631418,
+  "true_rate_treatment_all_assigned": 0.48894933696021764,
+  "true_effect_pp": 5.474328459707584,
+  "injected_duplicates": 243,
+  "injected_lost_quiz_starts": 40
+}

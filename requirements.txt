@@ -1,1 +1,5 @@
-pandas>=2.0
+# Pipeline: simulated data -> DuckDB SQL -> statistics -> dashboard/data.js
+pandas==3.1.2
+numpy==2.5.5
+duckdb==2.0.1
+scipy==1.18.1
